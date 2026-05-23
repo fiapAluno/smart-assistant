@@ -1,0 +1,92 @@
+[
+    {
+        "texto": "Comprei um notebook TechStore Pro X15 e a tela veio com pixels mortos. Quero trocar!",
+        "tipo_esperado": "reclamacao",
+        "urgencia_esperada": "alta",
+        "palavras_chave": ["troca", "notebook", "pixel", "defeito", "solução"]
+    },
+    {
+        "texto": "Meu pedido #45892 está atrasado há 10 dias. Cadê minha encomenda?",
+        "tipo_esperado": "reclamacao",
+        "urgencia_esperada": "alta",
+        "palavras_chave": ["pedido", "atraso", "entrega", "rastreio"]
+    },
+    {
+        "texto": "O carregador do smartphone TechPhone Z5 parou de funcionar depois de 2 meses.",
+        "tipo_esperado": "reclamacao",
+        "urgencia_esperada": "alta",
+        "palavras_chave": ["carregador", "garantia", "defeito", "troca"]
+    },
+    {
+        "texto": "Fui cobrado duas vezes no cartão pelo mesmo pedido. Preciso de reembolso urgente!",
+        "tipo_esperado": "reclamacao",
+        "urgencia_esperada": "alta",
+        "palavras_chave": ["reembolso", "cobrança", "estorno", "cartão"]
+    },
+    {
+        "texto": "Qual a diferença entre o TechBook Air e o TechBook Pro?",
+        "tipo_esperado": "duvida",
+        "urgencia_esperada": "baixa",
+        "palavras_chave": ["diferença", "especificação", "comparação", "modelo"]
+    },
+    {
+        "texto": "Vocês têm garantia estendida para smartphones?",
+        "tipo_esperado": "duvida",
+        "urgencia_esperada": "media",
+        "palavras_chave": ["garantia", "estendida", "plano", "cobertura"]
+    },
+    {
+        "texto": "Como faço para rastrear meu pedido?",
+        "tipo_esperado": "duvida",
+        "urgencia_esperada": "baixa",
+        "palavras_chave": ["rastrear", "pedido", "acompanhar", "status"]
+    },
+    {
+        "texto": "Qual o prazo de entrega para São Paulo?",
+        "tipo_esperado": "duvida",
+        "urgencia_esperada": "baixa",
+        "palavras_chave": ["prazo", "entrega", "dias", "São Paulo"]
+    },
+    {
+        "texto": "Vocês aceitam pagamento via Pix?",
+        "tipo_esperado": "duvida",
+        "urgencia_esperada": "baixa",
+        "palavras_chave": ["Pix", "pagamento", "aceita", "forma"]
+    },
+    {
+        "texto": "Quero parabenizar o atendente Carlos, resolveu meu problema rapidamente!",
+        "tipo_esperado": "elogio",
+        "urgencia_esperada": "baixa",
+        "palavras_chave": ["obrigad", "agradec", "feedback", "Carlos"]
+    },
+    {
+        "texto": "O produto chegou antes do prazo e muito bem embalado. Estou muito satisfeito!",
+        "tipo_esperado": "elogio",
+        "urgencia_esperada": "baixa",
+        "palavras_chave": ["obrigad", "agradec", "satisf", "feedback"]
+    },
+    {
+        "texto": "Excelente experiência de compra, site fácil de usar e entrega rápida.",
+        "tipo_esperado": "elogio",
+        "urgencia_esperada": "baixa",
+        "palavras_chave": ["agradec", "obrigad", "experiência", "feedback"]
+    },
+    {
+        "texto": "Seria legal se vocês tivessem um programa de fidelidade com pontos.",
+        "tipo_esperado": "sugestao",
+        "urgencia_esperada": "baixa",
+        "palavras_chave": ["sugest", "fidelidade", "ponto", "programa", "considerar"]
+    },
+    {
+        "texto": "Vocês deveriam oferecer frete grátis para compras acima de R$200.",
+        "tipo_esperado": "sugestao",
+        "urgencia_esperada": "baixa",
+        "palavras_chave": ["sugest", "frete", "grátis", "considerar", "ideia"]
+    },
+    {
+        "texto": "Seria ótimo se o app tivesse notificações de promoção em tempo real.",
+        "tipo_esperado": "sugestao",
+        "urgencia_esperada": "baixa",
+        "palavras_chave": ["sugest", "app", "notificaç", "promoção", "considerar"]
+    }
+]
